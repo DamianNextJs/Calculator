@@ -37,7 +37,7 @@ public class Calculator
         return Math.Pow(num, square);
     }
 
-    public static double root(double num)
+    public static double Root(double num)
     {
         return Math.Sqrt(num);
     }
