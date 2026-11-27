@@ -6,12 +6,12 @@ namespace Calculator;
 
 public class Calculator
 {
-    public static double square(double num, int square)
+    public static double Square(double num, int square)
     {
         return Math.Pow(num, square);
     }
 
-    public static double root(double num)
+    public static double Root(double num)
     {
         return Math.Sqrt(num);
     }
