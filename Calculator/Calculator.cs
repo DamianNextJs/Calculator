@@ -24,7 +24,7 @@ public class Calculator
 
     public static int Divide(int a, int b)
     {
-        if(b == 0)
+        if (b == 0)
         {
             throw new Exception("Cannot divide by 0");
         }
@@ -32,7 +32,7 @@ public class Calculator
         return a / b;
     }
 
-    public static double square(double num, int square)
+    public static double Square(double num, int square)
     {
         return Math.Pow(num, square);
     }
