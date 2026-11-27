@@ -1,4 +1,6 @@
-﻿Console.WriteLine("Please enter the first number:");
+﻿using Calculator;
+
+Console.WriteLine("Please enter the first number:");
 double firstNumber = double.Parse(Console.ReadLine());
 Console.WriteLine("Please enter the second number:");
 double secondNumber = double.Parse(Console.ReadLine());
@@ -15,7 +17,14 @@ Console.WriteLine("""
 
 int userChoice = int.Parse(Console.ReadLine());
 
+double result = 0;
+
 switch(userChoice)
 {
-
+    case 1:
+        result = Calculator.Calculator.Add(firstNumber, (int)secondNumber);
+        break;
+    case 2:
+        result = Calculator.Calculator.Sub(firstNumber, (int)secondNumber);
+        break;
 }
