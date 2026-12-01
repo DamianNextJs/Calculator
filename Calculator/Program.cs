@@ -21,6 +21,20 @@ double result = 0;
 
 switch(userChoice)
 {
+    case 3:
+        result = Calculator.Calculator.Multiply((int)firstNumber, (int)secondNumber);
+        break;
+    case 4:
+        result = Calculator.Calculator.Divide((int)firstNumber, (int)secondNumber);
+        break;
+    case 7:
+        Environment.Exit(67);
+        break;
+
+    default:
+        result = 0;
+switch(userChoice)
+{
     case 1:
         result = Calculator.Calculator.Add(firstNumber, (int)secondNumber);
         break;
@@ -38,3 +52,5 @@ switch(userChoice)
         result = Calculator.Calculator.Root(firstNumber);
         break;
 }
+
+Console.WriteLine("Result: ", result);
