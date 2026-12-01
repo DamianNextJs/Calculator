@@ -1,6 +1,4 @@
-﻿
-
-using Calculator;
+﻿using Calculator;
 
 Console.WriteLine("Please enter the first number:");
 double firstNumber = double.Parse(Console.ReadLine());
@@ -35,6 +33,23 @@ switch(userChoice)
 
     default:
         result = 0;
+switch(userChoice)
+{
+    case 1:
+        result = Calculator.Calculator.Add(firstNumber, (int)secondNumber);
+        break;
+    case 2:
+        result = Calculator.Calculator.Sub(firstNumber, (int)secondNumber);
+double result;
+
+switch(userChoice)
+{
+    case 5:
+        result = Calculator.Calculator.Square(firstNumber, (int) secondNumber);
+        break;
+
+    case 6:
+        result = Calculator.Calculator.Root(firstNumber);
         break;
 }
 
