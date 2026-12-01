@@ -17,12 +17,21 @@ Console.WriteLine("""
 
 int userChoice = int.Parse(Console.ReadLine());
 
+double result = 0;
+
+switch(userChoice)
+{
+    case 1:
+        result = Calculator.Calculator.Add(firstNumber, (int)secondNumber);
+        break;
+    case 2:
+        result = Calculator.Calculator.Sub(firstNumber, (int)secondNumber);
 double result;
 
 switch(userChoice)
 {
     case 5:
-        result = Calculator.Calculator.square(firstNumber, (int) secondNumber);
+        result = Calculator.Calculator.Square(firstNumber, (int) secondNumber);
         break;
 
     case 6:
