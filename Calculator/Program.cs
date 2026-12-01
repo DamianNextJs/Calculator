@@ -19,38 +19,33 @@ int userChoice = int.Parse(Console.ReadLine());
 
 double result = 0;
 
-switch(userChoice)
+switch (userChoice)
 {
+    case 1:
+        result = Calculator.Calculator.Add(firstNumber, secondNumber);
+        break;
+    case 2:
+        result = Calculator.Calculator.Sub(firstNumber, secondNumber);
+        break;
     case 3:
-        result = Calculator.Calculator.Multiply((int)firstNumber, (int)secondNumber);
+        result = Calculator.Calculator.Multiply(firstNumber, secondNumber);
         break;
     case 4:
-        result = Calculator.Calculator.Divide((int)firstNumber, (int)secondNumber);
+        result = Calculator.Calculator.Divide(firstNumber, secondNumber);
+        break;
+    case 5:
+        result = Calculator.Calculator.Square(firstNumber, secondNumber);
+        break;
+    case 6:
+        result = Calculator.Calculator.Root(firstNumber);
         break;
     case 7:
         Environment.Exit(67);
         break;
-
     default:
         result = 0;
-switch(userChoice)
-{
-    case 1:
-        result = Calculator.Calculator.Add(firstNumber, (int)secondNumber);
         break;
-    case 2:
-        result = Calculator.Calculator.Sub(firstNumber, (int)secondNumber);
-double result;
+} 
 
-switch(userChoice)
-{
-    case 5:
-        result = Calculator.Calculator.Square(firstNumber, (int) secondNumber);
-        break;
-
-    case 6:
-        result = Calculator.Calculator.Root(firstNumber);
-        break;
-}
 
 Console.WriteLine("Result: ", result);

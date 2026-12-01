@@ -6,23 +6,24 @@ namespace Calculator;
 
 public class Calculator
 {
-    public static int Add(int a, int b)
+    public static double Add(double a, double b)
     {
         return a + b;
     }
 
-    public static int Sub(int a, int b) 
+    public static double Sub(double a, double b) 
     {
-        return a - b;
+        var result = a - b;
+        return result;
     }
         
 
-   public static int Multiply(int a, int b)
+   public static double Multiply(double a, double b)
    {
        return a * b;
    }
 
-    public static int Divide(int a, int b)
+    public static double Divide(double a, double b)
     {
         if (b == 0)
         {
@@ -32,7 +33,7 @@ public class Calculator
         return a / b;
     }
 
-    public static double Square(double num, int square)
+    public static double Square(double num, double square)
     {
         return Math.Pow(num, square);
     }
