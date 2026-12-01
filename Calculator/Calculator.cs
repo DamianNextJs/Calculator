@@ -13,8 +13,7 @@ public class Calculator
 
     public static double Sub(double a, double b) 
     {
-        var result = a - b;
-        return result;
+        return a -b;
     }
         
 

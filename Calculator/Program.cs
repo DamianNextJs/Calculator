@@ -48,4 +48,4 @@ switch (userChoice)
 } 
 
 
-Console.WriteLine("Result: ", result);
+Console.WriteLine($"Result: {result}");
