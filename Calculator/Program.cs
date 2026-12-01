@@ -1,10 +1,5 @@
 ﻿using Calculator;
 
-Console.WriteLine("Please enter the first number:");
-double firstNumber = double.Parse(Console.ReadLine());
-Console.WriteLine("Please enter the second number:");
-double secondNumber = double.Parse(Console.ReadLine());
-
 Console.WriteLine("""
     1) Add
     2) Subtract
@@ -17,24 +12,34 @@ Console.WriteLine("""
 
 int userChoice = int.Parse(Console.ReadLine());
 
+double firstNumber;
+double secondNumber;
+
+Console.WriteLine("Please enter the first number:");
+firstNumber = double.Parse(Console.ReadLine());
+
 double result = 0;
 
 switch (userChoice)
 {
     case 1:
+        secondNumber = secondNumberPrompt();
         result = Calculator.Calculator.Add(firstNumber, secondNumber);
         break;
     case 2:
+        secondNumber = secondNumberPrompt();
         result = Calculator.Calculator.Sub(firstNumber, secondNumber);
         break;
     case 3:
+        secondNumber = secondNumberPrompt();
         result = Calculator.Calculator.Multiply(firstNumber, secondNumber);
         break;
     case 4:
+        secondNumber = secondNumberPrompt();
         result = Calculator.Calculator.Divide(firstNumber, secondNumber);
         break;
     case 5:
-        result = Calculator.Calculator.Square(firstNumber, secondNumber);
+        result = Calculator.Calculator.Square(firstNumber);
         break;
     case 6:
         result = Calculator.Calculator.Root(firstNumber);
@@ -49,3 +54,9 @@ switch (userChoice)
 
 
 Console.WriteLine($"Result: {result}");
+
+double secondNumberPrompt()
+{
+    Console.WriteLine("Please enter the second number:");
+    return double.Parse(Console.ReadLine());
+}

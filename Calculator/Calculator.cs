@@ -32,9 +32,9 @@ public class Calculator
         return a / b;
     }
 
-    public static double Square(double num, double square)
+    public static double Square(double num)
     {
-        return Math.Pow(num, square);
+        return Math.Pow(num, 2);
     }
 
     public static double Root(double num)
